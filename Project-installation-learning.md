@@ -7,5 +7,7 @@
 7. I couldn't remove all the files in the local project. It seems I have to delete them using Total Commander, in administrator mode.
 8. I asked Daniel to help at this point, he assisted me in re-installing the project. He explained how to duplicate content in the new project from the changes he made in businesselements-site project.
 9. Currently duplicating the content.
+10. Install the material-design-iconic-font, in git bash **bower install material-design-iconic-font --save-dev**. The --save-dev option creates the dependency, otherwise it is only for testing. 
+
 
 
